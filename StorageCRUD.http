@@ -1,0 +1,6 @@
+@StorageCRUD_HostAddress = http://localhost:5099
+
+GET {{StorageCRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
